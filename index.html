@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      color: #1a1a1a;
+      background: #fafafa;
+      display: flex;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    main {
+      max-width: 800px;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+      color: #444;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      display: block;
+    }
+
+    figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, static world</h1>
+    <p>A minimal page with a locally linked image asset.</p>
+    <figure>
+      <img src="hero.jpg" alt="Landscape photograph of a mountain valley" width="1200" height="801">
+      <figcaption>Photo by Bailey Zindel on Unsplash</figcaption>
+    </figure>
+  </main>
+</body>
+</html>
